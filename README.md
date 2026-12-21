@@ -15,15 +15,17 @@ I enjoy learning how hardware and software work together, experimenting with mic
 
 ## Featured Projects
 
-Projects are being developed and documented here:
+### [ESP32 IoT Environment Monitor](https://github.com/efe-uzun/esp32-iot-environment-monitor)
+DHT22-based temperature and humidity monitoring with ESP32, Wi-Fi, and optional MQTT telemetry. Includes non-blocking reconnect logic, sensor-data validation, JSON payload formatting, a hardware-free simulator, native C++ tests, and CI.
 
-- **ESP32 IoT Environment Monitor** — sensor-based environmental monitoring with wireless data communication.
-- **Smart Energy Monitor** — voltage, current, power, and energy measurement.
-- **Embedded Systems Lab** — hands-on examples covering GPIO, ADC, PWM, UART, SPI, and I2C.
+### [Smart Energy Monitor](https://github.com/efe-uzun/smart-energy-monitor)
+ESP32 + INA219 low-voltage DC monitoring firmware for voltage, current, power, and energy. Includes trapezoidal energy integration, native C++ unit tests, a Python telemetry simulator, and CI.
+
+Both projects include software-side tests and simulation. Physical sensor calibration and hardware validation are still pending.
 
 ## Tech I'm Exploring
 
-`C` · `C++` · `ESP32` · `Arduino` · `MQTT` · `Git`
+`C` · `C++` · `ESP32` · `Arduino` · `MQTT` · `Git` · `PlatformIO`
 
 ---
 
