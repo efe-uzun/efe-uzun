@@ -23,6 +23,9 @@ ESP32 + INA219 low-voltage DC monitoring firmware for voltage, current, power, a
 
 Both projects include software-side tests and simulation. Physical sensor calibration and hardware validation are still pending.
 
+### [Modbus RTU Industrial Sensor Gateway](https://github.com/efe-uzun/efe-uzun/tree/main/projects/modbus-rtu-industrial-gateway)
+ESP32-based Modbus RTU slave/gateway with CRC-16, holding/input registers, read/write function codes, exception handling, RS-485 UART adapter, a hardware-free simulator, native C++ tests, and CI. Physical RS-485 interoperability testing is pending.
+
 ## Tech I'm Exploring
 
 `C` · `C++` · `ESP32` · `Arduino` · `MQTT` · `Git` · `PlatformIO`
